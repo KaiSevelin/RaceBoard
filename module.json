@@ -1,0 +1,34 @@
+{
+  "id": "raceboard",
+  "title": "RaceBoard",
+  "description": "Floating progress-race tracker. The GM ticks boxes on competing Tracks; players watch. Saved as Foundry JournalEntryPage documents, embeddable in journals, announcing a Winner when a Track fills.",
+  "version": "0.4.2",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    { "name": "Kai Sevelin" }
+  ],
+  "esmodules": [
+    "scripts/module.js"
+  ],
+  "styles": [
+    "styles/raceboard.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "JournalEntryPage": {
+      "race": {
+        "htmlFields": []
+      }
+    }
+  },
+  "socket": true
+}
